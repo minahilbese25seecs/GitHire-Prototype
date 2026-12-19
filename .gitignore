@@ -1,0 +1,36 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# API keys and database credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local candidate and recruiter data
+/application/data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Backup files
+GitHire_backup*/
+*.bak
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

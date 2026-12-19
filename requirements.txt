@@ -1,0 +1,6 @@
+# Core application. pip selects compatible releases for your interpreter.
+streamlit>=1.50,<2
+plotly>=5.24,<7
+mysql-connector-python>=9.1,<10
+requests>=2.32,<3
+tomli>=2.0,<3; python_version < "3.11"
