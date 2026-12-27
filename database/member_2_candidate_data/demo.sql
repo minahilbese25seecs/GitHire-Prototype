@@ -69,3 +69,62 @@ INSERT INTO repo_languages (repo_id,language_name,byte_count) VALUES (10, 'HTML'
 INSERT INTO evidence_files (file_id,repo_id,file_path,github_file_url) VALUES (10, 10, 'api/trips.py', 'https://github.com/gh-demo-ali/bus-schedule/blob/main/api/trips.py');
 INSERT INTO detected_evidence (file_id,skill_id,artifact_type) VALUES (10, 1, 'Route');
 INSERT INTO detected_evidence (file_id,skill_id,artifact_type) VALUES (10, 18, 'Route');
+
+-- TEAM DATA BEGIN
+
+-- Lina / clinic-booking
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (1,'tests/scenarios_1.py','https://github.com/gh-demo-lina/clinic-booking/blob/main/tests/scenarios_1.py');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,27,'Test');
+
+-- Faris / parcel-tracker
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (2,'tests/scenarios_2.js','https://github.com/gh-demo-faris/parcel-tracker/blob/main/tests/scenarios_2.js');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,28,'Test');
+
+-- Noor / library-loans
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (3,'tests/scenarios_3.java','https://github.com/gh-demo-noor/library-loans/blob/main/tests/scenarios_3.java');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+
+-- Taha / invoice-desk
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (4,'tests/scenarios_4.ts','https://github.com/gh-demo-taha/invoice-desk/blob/main/tests/scenarios_4.ts');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,28,'Test');
+
+-- Maya / campus-map
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (5,'tests/scenarios_5.js','https://github.com/gh-demo-maya/campus-map/blob/main/tests/scenarios_5.js');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,28,'Test');
+
+-- Zain / event-tickets
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (6,'tests/scenarios_6.py','https://github.com/gh-demo-zain/event-tickets/blob/main/tests/scenarios_6.py');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,27,'Test');
+
+-- Iqra / stock-ledger
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (7,'tests/scenarios_7.php','https://github.com/gh-demo-iqra/stock-ledger/blob/main/tests/scenarios_7.php');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+
+-- Saad / weather-feed
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (8,'tests/scenarios_8.go','https://github.com/gh-demo-saad/weather-feed/blob/main/tests/scenarios_8.go');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+
+-- Hira / course-portal
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (9,'tests/scenarios_9.ts','https://github.com/gh-demo-hira/course-portal/blob/main/tests/scenarios_9.ts');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,28,'Test');
+
+-- Ali / bus-schedule
+INSERT INTO evidence_files(repo_id,file_path,github_file_url) VALUES (10,'tests/scenarios_10.py','https://github.com/gh-demo-ali/bus-schedule/blob/main/tests/scenarios_10.py');
+SET @test_file = LAST_INSERT_ID();
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,26,'Test');
+INSERT INTO detected_evidence(file_id,skill_id,artifact_type) VALUES (@test_file,27,'Test');
